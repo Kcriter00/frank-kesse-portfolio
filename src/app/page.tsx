@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import {
   ArrowDown, ArrowRight, ArrowUpRight, Code2, Github, Layers3,
-  Mail, Menu, MonitorSmartphone, Terminal, X, MapPin, Sparkles
+  Mail, Menu, MonitorSmartphone, X, MapPin, Sparkles
 } from "lucide-react";
 import { useState } from "react";
 
