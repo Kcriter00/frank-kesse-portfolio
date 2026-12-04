@@ -111,7 +111,7 @@ export default function Home() {
         <div className="container"><div className="contact-panel card">
           <div className="eyebrow">04 / Contact</div><h2 style={{ fontSize: "clamp(38px, 7vw, 72px)", letterSpacing: "-.07em", lineHeight: 1.05, margin: "20px 0" }}>Have a good idea?<br/><span style={{ color: "var(--accent)" }}>Let’s build it.</span></h2>
           <p className="muted" style={{ maxWidth: 480, lineHeight: 1.8 }}>I’m open to meaningful conversations, collaborations and opportunities to build useful software.</p>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: 12, marginTop: 28 }}><a className="primary-link" href="https://github.com/Kcriter00" target="_blank" rel="noreferrer"><Github size={16}/> Find me on GitHub <ArrowUpRight size={15}/></a><a className="secondary-link" href="https://github.com/Kcriter00" target="_blank" rel="noreferrer">Open GitHub profile <ArrowUpRight size={15}/></a></div>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 12, marginTop: 28 }}><a className="primary-link" href="https://github.com/Kcriter00" target="_blank" rel="noreferrer"><Github size={16}/> Find me on GitHub <ArrowUpRight size={15}/></a><a className="secondary-link" href="mailto:ampadufrankkesse@gmail.com"><Mail size={15}/> Email me</a><a className="secondary-link" href="https://www.linkedin.com/in/frank-kesse-ampadu-098924393/" target="_blank" rel="noreferrer">LinkedIn <ArrowUpRight size={15}/></a></div>
         </div></div>
       </section>
 
