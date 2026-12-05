@@ -1,32 +1,26 @@
 # Frank Kesse Ampadu — Portfolio
 
-A modern, responsive personal portfolio built with Next.js, TypeScript, Tailwind CSS and Framer Motion.
+Live: https://frank-kesse-portfolio.vercel.app
 
-## Getting started
+Built with Next.js, TypeScript and Tailwind CSS.
 
-Requirements: Node.js 20.9 or newer.
+## Run locally
+
+Requires Node.js 20.11 or newer.
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
-Open http://localhost:3000.
+Checks: `npm run lint` and `npm run build`.
 
-## Before publishing
+## Editing content
 
-- Replace the placeholder canonical URL in `src/app/layout.tsx` with the final domain.
-- Add a professional email address to the contact link in `src/app/page.tsx`.
-- Review project descriptions, technology tags and repository links for accuracy.
-- Add a downloadable CV and real project screenshots when ready.
+| What | Where |
+| --- | --- |
+| Contact details, CV, photo | `src/data/profile.ts` |
+| Projects, screenshots, links | `src/data/projects.ts` |
+| Skills | `src/data/skills.ts` |
 
-## Build
-
-```bash
-npm run build
-npm run start
-```
-
-## Deploy
-
-Import this repository into Vercel. The default Next.js build settings are detected automatically.
+Images and the CV go in `public/`.
