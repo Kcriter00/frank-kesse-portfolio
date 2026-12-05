@@ -1,7 +1,10 @@
 import type { Metadata, Viewport } from "next";
+import { profile } from "@/data/profile";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(profile.siteUrl),
+  alternates: { canonical: "/" },
   title: {
     default: "Frank Kesse Ampadu | Software Developer",
     template: "%s | Frank Kesse Ampadu"
@@ -23,10 +26,11 @@ export const metadata: Metadata = {
     title: "Frank Kesse Ampadu | Software Developer",
     description: "Building practical digital products through thoughtful engineering.",
     type: "website",
+    url: "/",
     locale: "en_GH"
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "Frank Kesse Ampadu | Software Developer",
     description: "Building practical digital products through thoughtful engineering."
   },
