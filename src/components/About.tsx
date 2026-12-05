@@ -13,6 +13,7 @@ export function About() {
         <div className="space-y-5 leading-8 text-muted">
           <p className="text-lg text-white">I’m an IT student in Ghana with hands-on experience in Flutter, React Native, Java and web development.</p>
           <p>I run DataCon Ghana, a mobile data reselling business, and build its web platform. I enjoy working from the problem through to the experience and the technology behind it.</p>
+          <p>During my industrial attachment at the Network Operations Center of the Judicial Service of Ghana, I gained entry-level networking experience.</p>
           <p>I’m open to collaborations and opportunities to build useful software.</p>
         </div>
       </div>
